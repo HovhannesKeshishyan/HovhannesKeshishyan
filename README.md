@@ -14,8 +14,8 @@ I'm a full-stack developer specializing in:
 ## 📈 Statistics
 
 <div>
-    <img height="198" width="336" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HovhannesKeshishyan&theme=github_dark&title_color=00AEFF&icon_color=2DDE98&text_color=fff" alt="GitHub Stats" />
-    <img height="198" width="336" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HovhannesKeshishyan&theme=github_dark&title_color=00AEFF&text_color=fff" alt="Top Languages by Repo" />
+    <img height="205" width="348" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HovhannesKeshishyan&theme=github_dark&title_color=00AEFF&icon_color=2DDE98&text_color=fff" alt="GitHub Stats" />
+    <img height="205" width="348" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HovhannesKeshishyan&theme=github_dark&title_color=00AEFF&text_color=fff" alt="Top Languages by Repo" />
 </div>
 <div>
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HovhannesKeshishyan&theme=github_dark&title_color=00AEFF&icon_color=2DDE98&text_color=fff" alt="Profile Details" />
